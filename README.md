@@ -13,6 +13,8 @@ Greenlit is a **security intelligence platform** for AI-built applications. It s
 
 ---
 
+**On this page** · [The Problem](#-the-problem) · [Core Features](#-core-features) · [Target ICP](#-target-icp) · [Architecture & Tech Stack](#️-architecture--tech-stack) · [Project Structure](#-project-structure)
+
 ## 🎯 The Problem
 
 Founders using AI code generation tools (Lovable, Bolt, Cursor) ship fast. They don't have a CTO, security engineer, or DevOps team. They have no way to know if their app is secure. They understand business risk ("anyone can download my entire database"), not technical jargon ("SQL injection via an un-parameterized query").
